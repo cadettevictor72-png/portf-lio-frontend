@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Victor Cadette</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto',sans-serif; }
+    body { background:#f0f0f0; color:#111; }
+    header { background:#111; color:white; padding:2rem; text-align:center; }
+    header h1 { font-size:2.5rem; margin-bottom:0.5rem; }
+    header p { font-size:1.2rem; }
+    section { max-width:1000px; margin:2rem auto; padding:0 1rem; }
+    h2 { text-align:center; margin-bottom:1rem; font-size:2rem; }
+    .projects { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; }
+    .project { background:white; padding:1rem; flex:1 1 300px; border-radius:10px; box-shadow:0 2px 12px rgba(0,0,0,0.15); text-align:center; transition:transform 0.3s, box-shadow 0.3s; }
+    .project:hover { transform:translateY(-5px); box-shadow:0 6px 20px rgba(0,0,0,0.2); }
+    .project img { width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:0.5rem; }
+    .project h3 { margin-bottom:0.5rem; font-size:1.3rem; color:#111; }
+    .project p { font-size:0.95rem; color:#555; }
+    .project a { text-decoration:none; color:inherit; }
+    footer { background:#111; color:white; text-align:center; padding:1rem; margin-top:2rem; }
+    .contact { text-align:center; margin:2rem 0; }
+    .contact a { text-decoration:none; color:white; background:#25D366; padding:1rem 2rem; border-radius:50px; font-weight:bold; transition:background 0.3s; }
+    .contact a:hover { background:#128C4A; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Victor Cadette</h1>
+  <p>Fluente em inglês | Desenvolvedor Front-end | Designer de Páginas Modernas</p>
+</header>
+
+<section>
+  <h2>Projetos</h2>
+  <div class="projects">
+    <div class="project">
+      <a href="academia.html" target="_blank">
+        <img src="img/academia.jpg" alt="Projeto Academia">
+        <h3>Espaço Fitness</h3>
+        <p>Landing page de academia moderna e responsiva.</p>
+      </a>
+    </div>
+    <div class="project">
+      <a href="barbearia.html" target="_blank">
+        <img src="img/barbearia.webp" alt="Projeto Barbearia">
+        <h3>Barbearia do Bigode</h3>
+        <p>Site de barbearia com foco em estilo e atendimento.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contato</h2>
+  <a href="https://wa.me/5518988200578" target="_blank">Fale comigo no WhatsApp</a>
+</section>
+
+<footer>
+  &copy; 2026 Victor Cadette. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
